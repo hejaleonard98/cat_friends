@@ -215,4 +215,18 @@ button:focus-visible {
     }
 }
 
+.friendsButton.isFriend {
+    background-color: rgb(30, 173, 255, 1);
+}
+
+.friendsButton.isFriend:hover {
+    background-color: rgba(40, 173, 255, 0.80);
+}
+
+.friendsButton.isFriend:active {
+    background-color: rgba(40, 173, 255, 0.50);
+}
+
+
+
 
